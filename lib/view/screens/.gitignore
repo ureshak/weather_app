@@ -1,0 +1,20 @@
+# Flutter / Dart
+build/
+.dart_tool/
+.packages
+.idea/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Android
+android/.gradle/
+android/app/build/
+*.apk
+*.keystore
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.framework
